@@ -18,7 +18,7 @@ description: Northern California USAG State Administrative Committee directory a
         <h2>Committee Roster</h2>
         <p>Phone numbers for all nine committee members, plus the SACC email for Penny Moyce.</p>
       </div>
-      <a class="btn-b btn-gold btn-sm-b" href="mailto:{{ site.chairman_email }}">Email SACC</a>
+      <a class="btn-b btn-red btn-sm-b" href="mailto:{{ site.chairman_email }}">Email SACC</a>
     </div>
     <div class="grid-3">
       {% for member in committee %}
@@ -46,10 +46,10 @@ description: Northern California USAG State Administrative Committee directory a
     <div class="grid-2">
       {% for m in minutes %}
       <article class="panel">
-        <div><span class="pill pill-forest">{{ m.date }}</span></div>
+        <div><span class="pill pill-navy">{{ m.date }}</span></div>
         <h3>{{ m.title }}</h3>
         <div class="panel-actions">
-          <a class="btn-b btn-forest btn-sm-b" href="{{ m.url }}" target="_blank" rel="noopener">Download PDF</a>
+          <a class="btn-b btn-navy btn-sm-b" href="{{ m.url }}" target="_blank" rel="noopener">Download PDF</a>
         </div>
       </article>
       {% endfor %}

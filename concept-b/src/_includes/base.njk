@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
   <title>{{ title }} | {{ site.name }}</title>
   <meta name="description" content="{{ description or 'Northern California USA Gymnastics Women\'s Program official handbook for state championships, qualifying scores, petitions, judging zones, and committee contacts.' }}">
   <meta property="og:title" content="{{ title }} | {{ site.name }}">
   <meta property="og:description" content="{{ description or 'Official Northern California Women\'s USA Gymnastics site for coaches, judges, athletes, and clubs.' }}">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/norcal-usag-logo.png">
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
@@ -22,14 +23,10 @@
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="masthead-brand" href="/">
-        <svg class="masthead-seal" viewBox="0 0 42 42" aria-hidden="true" focusable="false">
-          <circle cx="21" cy="21" r="20" fill="#16382C"/>
-          <circle cx="21" cy="21" r="16" fill="none" stroke="#C48A22" stroke-width="1.5"/>
-          <path d="M21 9l6 10h-3.5l5.5 9h-5v5h-4v-5h-5l5.5-9H15l6-10z" fill="#FAF8F4"/>
-        </svg>
+        <img class="masthead-logo" src="/assets/norcal-usag-logo.png" width="752" height="544" alt="USA Gymnastics Northern California logo">
         <span class="masthead-name">
-          <strong>Northern California USAG</strong>
-          <span>Women's Program Handbook</span>
+          <strong>Women's Program</strong>
+          <span>State Committee Directory</span>
         </span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-b" onclick="var n=document.getElementById('nav-b');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);">Menu</button>
@@ -43,7 +40,7 @@
           <li><a href="/news/" {% if page.url == '/news/' %}aria-current="page"{% endif %}>News</a></li>
         </ul>
         <div class="nav-cta-b">
-          <a class="btn-b btn-forest btn-sm-b" href="/forms/">Forms &amp; Petitions</a>
+          <a class="btn-b btn-navy btn-sm-b" href="/forms/">Forms &amp; Petitions</a>
         </div>
       </nav>
     </div>

@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
   <title>{{ title }} | {{ site.name }}</title>
   <meta name="description" content="{{ description or 'Official Northern California USA Gymnastics Women\'s Program schedule, state championships, qualifying scores, petition forms, and State Administrative Committee directory.' }}">
   <meta property="og:title" content="{{ title }} | {{ site.name }}">
   <meta property="og:description" content="{{ description or 'Northern California USA Gymnastics Women\'s Program official hub for coaches, athletes, judges, and families.' }}">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/norcal-usag-logo.png">
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
@@ -16,13 +17,9 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-          <rect width="40" height="40" rx="8" fill="#0B1F3A"/>
-          <text x="20" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">NC</text>
-          <rect x="9" y="31" width="22" height="3" rx="1.5" fill="#C8102E"/>
-        </svg>
+        <img class="brand-logo" src="/assets/norcal-usag-logo.png" width="752" height="544" alt="USA Gymnastics Northern California logo">
         <span class="brand-text">
-          <span class="brand-title">NorCal USAG</span>
+          <span class="brand-title">Northern California</span>
           <span class="brand-sub">Women's Gymnastics</span>
         </span>
       </a>
@@ -51,6 +48,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
+          <div class="footer-logo-badge"><img class="footer-logo" src="/assets/norcal-usag-logo.png" width="752" height="544" alt="USA Gymnastics Northern California logo"></div>
           <h2>{{ site.name }}</h2>
           <p>{{ site.program }} | {{ site.region }}</p>
           <p>State Chair: {{ site.chairman }} ({{ site.chairman_phone }})</p>

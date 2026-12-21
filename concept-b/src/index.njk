@@ -10,8 +10,8 @@ description: Northern California USA Gymnastics Women's Program official directo
       <h1>Northern California Women's USA Gymnastics</h1>
       <p class="lead">State championship schedules, qualifying and petition standards, downloadable forms, and direct contacts for Northern California Development Program and Xcel clubs.</p>
       <div class="hero-btns">
-        <a class="btn-b btn-forest" href="/state-meets/">View 2026-2027 State Meets</a>
-        <a class="btn-b btn-gold" href="/forms/">Petition Forms &amp; PDFs</a>
+        <a class="btn-b btn-navy" href="/state-meets/">View 2026-2027 State Meets</a>
+        <a class="btn-b btn-red" href="/forms/">Petition Forms &amp; PDFs</a>
       </div>
     </div>
     <aside class="ledger-panel" aria-label="Season snapshot">
@@ -52,7 +52,7 @@ description: Northern California USA Gymnastics Women's Program official directo
         <h2>2026-2027 State Championship Schedule</h2>
         <p>Chronological state meet ledger for Fall 2026 and Spring 2027.</p>
       </div>
-      <a class="btn-b btn-forest btn-sm-b" href="/state-meets/">Full Championship Guide</a>
+      <a class="btn-b btn-navy btn-sm-b" href="/state-meets/">Full Championship Guide</a>
     </div>
     <div class="schedule-list">
       {% for meet in state_meets %}
@@ -79,7 +79,7 @@ description: Northern California USA Gymnastics Women's Program official directo
         <h2>Qualifying &amp; Petition Standards</h2>
         <p>{{ scores.note }}</p>
       </div>
-      <a class="btn-b btn-gold btn-sm-b" href="/forms/">Download Petition PDFs</a>
+      <a class="btn-b btn-red btn-sm-b" href="/forms/">Download Petition PDFs</a>
     </div>
     <div class="grid-2">
       <div class="table-shell">
@@ -113,7 +113,7 @@ description: Northern California USA Gymnastics Women's Program official directo
         <h2>News, Governance &amp; Six NorCal Zones</h2>
         <p>Recent state committee notices, meeting minutes, and regional zone representation.</p>
       </div>
-      <a class="btn-b btn-forest btn-sm-b" href="/news/">All Announcements</a>
+      <a class="btn-b btn-navy btn-sm-b" href="/news/">All Announcements</a>
     </div>
     <div class="grid-2">
       <div>
@@ -121,7 +121,7 @@ description: Northern California USA Gymnastics Women's Program official directo
           {% for item in news %}
             {% if loop.index <= 3 %}
             <article class="panel">
-              <div><span class="pill pill-forest">{{ item.category }}</span> <span style="font-size:0.82rem;color:#57534E;font-weight:700;">{{ item.date }}</span></div>
+              <div><span class="pill pill-navy">{{ item.category }}</span> <span style="font-size:0.82rem;color:#4B5563;font-weight:700;">{{ item.date }}</span></div>
               <h3>{{ item.title }}</h3>
               <p>{{ item.summary }}</p>
             </article>
@@ -138,7 +138,7 @@ description: Northern California USA Gymnastics Women's Program official directo
           {% endfor %}
         </div>
         <div class="panel-actions">
-          <a class="btn-b btn-forest btn-sm-b" href="/committee/">Committee Directory &amp; Minutes</a>
+          <a class="btn-b btn-navy btn-sm-b" href="/committee/">Committee Directory &amp; Minutes</a>
         </div>
       </div>
     </div>
