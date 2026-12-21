@@ -1,0 +1,58 @@
+---
+layout: base.njk
+permalink: /judging/
+title: Judging, Rules & Safety
+description: NorCal USAG judging selection criteria, six geographic zones, 2026-2027 technical updates, and SafeSport compliance documents.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Judging, Rules &amp; Compliance</h1>
+    <p>State championship panel selection criteria, NorCal judging zones, 2026-2027 technical updates, and SafeSport standards.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="notice-box">
+      <h3>State Championship Panel Selection</h3>
+      <p>The SACC, Assignor, and State Judging Director Julie Andrews (925-640-9976) assign state judges based on rating, experience, leadership, CPE completion, current-season assignments, and Gymjas availability across all six NorCal zones.</p>
+    </div>
+    <div class="band-head">
+      <div>
+        <h2>Six NorCal Judging Zones</h2>
+        <p>Geographic representation across Northern California state meets.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+      {% for zone in zones %}
+      <article class="panel zone-panel">
+        <span class="zone-index" aria-hidden="true">0{{ loop.index }}</span>
+        <h3>{{ zone.name }}</h3>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-paper">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Rules, Updates &amp; SafeSport PDFs</h2>
+        <p>Verified 2026-2027 national rules and safety policies.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      {% for doc in rules %}
+      <article class="panel">
+        <div><span class="pill pill-forest">{{ doc.category }}</span></div>
+        <h3>{{ doc.title }}</h3>
+        <p>{{ doc.description }}</p>
+        <div class="panel-actions">
+          <a class="btn-b btn-forest btn-sm-b" href="{{ doc.url }}" target="_blank" rel="noopener">Open PDF</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

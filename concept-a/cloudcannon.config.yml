@@ -1,0 +1,26 @@
+source: src
+paths:
+  data: _data
+  static: ""
+  uploads: assets/uploads
+collections_config:
+  state_meets:
+    path: _data/state_meets.json
+    output: false
+    description: 2026-2027 NorCal State Championships schedule
+  committee:
+    path: _data/committee.json
+    output: false
+    description: State Administrative Committee roster
+  forms:
+    path: _data/forms.json
+    output: false
+    description: Petition and administrative PDFs
+  news:
+    path: _data/news.json
+    output: false
+    description: NorCal and Region 1 announcements
+  minutes:
+    path: _data/minutes.json
+    output: false
+    description: Committee meeting minutes

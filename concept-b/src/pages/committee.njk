@@ -1,0 +1,58 @@
+---
+layout: base.njk
+permalink: /committee/
+title: State Committee & Minutes
+description: Northern California USAG State Administrative Committee directory and meeting minutes archive.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>State Administrative Committee</h1>
+    <p>Nine committee leaders serving Northern California Women's USA Gymnastics clubs, coaches, and judges.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Committee Roster</h2>
+        <p>Phone numbers for all nine committee members, plus the SACC email for Penny Moyce.</p>
+      </div>
+      <a class="btn-b btn-gold btn-sm-b" href="mailto:{{ site.chairman_email }}">Email SACC</a>
+    </div>
+    <div class="grid-3">
+      {% for member in committee %}
+      <article class="panel">
+        <h3>{{ member.name }}</h3>
+        <p class="detail"><strong>{{ member.role }}</strong></p>
+        <p class="detail">Phone: <a href="tel:{{ member.phone }}">{{ member.phone }}</a></p>
+        {% if member.email %}
+        <p class="detail">Email: <a href="mailto:{{ member.email }}">{{ member.email }}</a></p>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-paper">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Published Meeting Minutes</h2>
+        <p>Official committee records available as PDF downloads.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      {% for m in minutes %}
+      <article class="panel">
+        <div><span class="pill pill-forest">{{ m.date }}</span></div>
+        <h3>{{ m.title }}</h3>
+        <div class="panel-actions">
+          <a class="btn-b btn-forest btn-sm-b" href="{{ m.url }}" target="_blank" rel="noopener">Download PDF</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

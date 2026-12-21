@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} | {{ site.name }}</title>
+  <meta name="description" content="{{ description or 'Official Northern California USA Gymnastics Women\'s Program schedule, state championships, qualifying scores, petition forms, and State Administrative Committee directory.' }}">
+  <meta property="og:title" content="{{ title }} | {{ site.name }}">
+  <meta property="og:description" content="{{ description or 'Northern California USA Gymnastics Women\'s Program official hub for coaches, athletes, judges, and families.' }}">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="8" fill="#0B1F3A"/>
+          <text x="20" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">NC</text>
+          <rect x="9" y="31" width="22" height="3" rx="1.5" fill="#C8102E"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">NorCal USAG</span>
+          <span class="brand-sub">Women's Gymnastics</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" onclick="var n=document.getElementById('primary-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);">Menu</button>
+      <nav id="primary-nav" class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="/state-meets/" {% if page.url == '/state-meets/' %}aria-current="page"{% endif %}>State Meets</a></li>
+          <li><a href="/forms/" {% if page.url == '/forms/' %}aria-current="page"{% endif %}>Forms</a></li>
+          <li><a href="/committee/" {% if page.url == '/committee/' %}aria-current="page"{% endif %}>Committee</a></li>
+          <li><a href="/judging/" {% if page.url == '/judging/' %}aria-current="page"{% endif %}>Judging &amp; Rules</a></li>
+          <li><a href="/news/" {% if page.url == '/news/' %}aria-current="page"{% endif %}>News</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary btn-sm" href="/forms/">Petition Forms</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>{{ site.name }}</h2>
+          <p>{{ site.program }} | {{ site.region }}</p>
+          <p>State Chair: {{ site.chairman }} ({{ site.chairman_phone }})</p>
+          <p>SACC Email: <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a></p>
+          <p>Scores: <a href="mailto:{{ site.scores_email }}">{{ site.scores_email }}</a></p>
+        </div>
+        <div>
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="/state-meets/">2026-2027 State Championships</a></li>
+            <li><a href="/forms/">State &amp; Regional Petitions</a></li>
+            <li><a href="/committee/">Committee &amp; Meeting Minutes</a></li>
+            <li><a href="/judging/">Judging Zones &amp; Rules</a></li>
+            <li><a href="/news/">NorCal &amp; Region 1 News</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>USA Gymnastics</h2>
+          <ul>
+            <li><a href="{{ site.usag_url }}" target="_blank" rel="noopener">USA Gymnastics National Site</a></li>
+            <li><a href="https://static.usagym.org/PDFs/Women/Rules/rp/rulespolicies.pdf" target="_blank" rel="noopener">Women's Rules &amp; Policies (PDF)</a></li>
+            <li><a href="https://static.usagym.org/PDFs/safesport/code_2026.pdf" target="_blank" rel="noopener">2026 SafeSport Code (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Northern California Women's USA Gymnastics ({{ site.region }}). Built for coaches, athletes, judges, and families.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

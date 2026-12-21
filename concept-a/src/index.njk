@@ -1,0 +1,160 @@
+---
+layout: base.njk
+title: Home
+description: Northern California USA Gymnastics Women's Program hub for 2026-2027 State Championships, qualifying scores, petition forms, judging zones, and committee contacts.
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">USA Gymnastics Region 1 | 2026-2027 Season</span>
+      <h1>Northern California Women's Gymnastics</h1>
+      <p class="hero-lead">Official state championship dates, qualifying scores, petition forms, and committee contacts for Northern California Development Program and Xcel clubs.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/state-meets/">2026-2027 State Meets</a>
+        <a class="btn btn-light" href="/forms/">Download Petition Forms</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-head">
+        <h2>Spring 2027 State Meets</h2>
+        <span class="badge badge-upcoming">Upcoming</span>
+      </div>
+      <ul class="mini-meet-list">
+        {% for meet in state_meets %}
+          {% if meet.status == "Upcoming" %}
+          <li class="mini-meet-item">
+            <span class="mini-meet-date">{{ meet.dates }}</span>
+            <span class="mini-meet-title">{{ meet.title }}</span>
+            <span class="mini-meet-loc">{{ meet.venue }} ({{ meet.city }}) | Host: {{ meet.host }}</span>
+          </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="quick-grid">
+      <div class="quick-card">
+        <div>
+          <h3>State Championships</h3>
+          <p>Dates, host clubs, venues, and qualifying scores for Fall 2026 and Spring 2027.</p>
+        </div>
+        <a class="btn btn-navy btn-sm" href="/state-meets/">View Schedule</a>
+      </div>
+      <div class="quick-card">
+        <div>
+          <h3>Petition Forms</h3>
+          <p>Injury petitions, Regional Level 6-10 and Xcel instructions, and the 2023-2024 Financial Statement.</p>
+        </div>
+        <a class="btn btn-navy btn-sm" href="/forms/">Open Forms</a>
+      </div>
+      <div class="quick-card">
+        <div>
+          <h3>State Committee</h3>
+          <p>Direct contact information for SACC Penny Moyce and all nine NorCal board members.</p>
+        </div>
+        <a class="btn btn-navy btn-sm" href="/committee/">Meet the Board</a>
+      </div>
+      <div class="quick-card">
+        <div>
+          <h3>Judging &amp; Rules</h3>
+          <p>State selection criteria across six NorCal zones, 2026-2027 updates, and SafeSport.</p>
+        </div>
+        <a class="btn btn-navy btn-sm" href="/judging/">Read Guidelines</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>2026-2027 NorCal State Championships</h2>
+        <p>Five state championship meets serving Development Program Levels 2-10 and Xcel Bronze through Sapphire.</p>
+      </div>
+      <a class="btn btn-primary btn-sm" href="/state-meets/">Full Meet Details</a>
+    </div>
+    <div class="cards-grid">
+      {% for meet in state_meets %}
+      <article class="card">
+        <div class="card-meta">
+          <span class="card-date">{{ meet.dates }}</span>
+          <span class="badge {% if meet.status == 'Upcoming' %}badge-upcoming{% else %}badge-completed{% endif %}">{{ meet.status }}</span>
+        </div>
+        <h3>{{ meet.title }}</h3>
+        <p class="card-detail"><strong>Host:</strong> {{ meet.host }}</p>
+        <p class="card-detail"><strong>Venue:</strong> {{ meet.venue }}, {{ meet.city }}</p>
+        <p>{{ meet.levels }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>State Qualifying &amp; Petition Scores</h2>
+        <p>{{ scores.note }}</p>
+      </div>
+      <a class="btn btn-navy btn-sm" href="/forms/">Petition Instructions</a>
+    </div>
+    <div class="cards-grid">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Xcel Division</th><th>State Qualifying</th><th>Petition Score</th></tr>
+          </thead>
+          <tbody>
+            {% for row in scores.xcel %}
+            <tr><td>{{ row.level }}</td><td class="num">{{ row.qualifying }}</td><td class="num">{{ row.petition }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Development Program</th><th>State Qualifying</th><th>Petition Score</th></tr>
+          </thead>
+          <tbody>
+            {% for row in scores.dp %}
+            <tr><td>{{ row.level }}</td><td class="num">{{ row.qualifying }}</td><td class="num">{{ row.petition }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Latest NorCal &amp; Region 1 Updates</h2>
+        <p>Official governance notices, bid updates, and seasonal guidance.</p>
+      </div>
+      <a class="btn btn-navy btn-sm" href="/news/">All Announcements</a>
+    </div>
+    <div class="cards-grid cards-grid-3">
+      {% for item in news %}
+        {% if loop.index <= 3 %}
+        <article class="card">
+          <div class="card-meta">
+            <span class="card-date">{{ item.date }}</span>
+            <span class="badge badge-cat">{{ item.category }}</span>
+          </div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.summary }}</p>
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

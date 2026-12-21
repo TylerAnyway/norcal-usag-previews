@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /news/
+title: News & Announcements
+description: Official Northern California USAG and Region 1 news, committee notices, and season updates.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>News &amp; Announcements</h1>
+    <p>State Administrative Committee notices and Region 1 updates for Northern California gymnastics clubs.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="grid-2">
+      {% for item in news %}
+      <article class="panel">
+        <div><span class="pill pill-forest">{{ item.category }}</span> <span style="font-size:0.82rem;color:#57534E;font-weight:700;">{{ item.date }}</span></div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.summary }}</p>
+        {% if item.pdf_url %}
+        <div class="panel-actions">
+          <a class="btn-b btn-gold btn-sm-b" href="{{ item.pdf_url }}" target="_blank" rel="noopener">Download PDF</a>
+        </div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

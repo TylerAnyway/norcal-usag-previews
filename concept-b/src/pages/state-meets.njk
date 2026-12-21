@@ -1,0 +1,72 @@
+---
+layout: base.njk
+permalink: /state-meets/
+title: 2026-2027 State Meets
+description: 2026-2027 Northern California USAG State Championships schedule, host clubs, venues, and qualifying scores.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>2026-2027 State Championships</h1>
+    <p>Complete Northern California Women's State Championship schedule, host clubs, venues, and qualifying score standards.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Season Schedule</h2>
+        <p>Fall 2026 and Spring 2027 championship hosts across Northern California.</p>
+      </div>
+      <a class="btn-b btn-gold btn-sm-b" href="/forms/">Petition Forms</a>
+    </div>
+    <div class="schedule-list">
+      {% for meet in state_meets %}
+      <div class="schedule-row">
+        <div class="sched-date">{{ meet.dates }}</div>
+        <div class="sched-main">
+          <h3>{{ meet.title }}</h3>
+          <p>{{ meet.levels }} | {{ meet.venue }}, {{ meet.city }}</p>
+        </div>
+        <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
+        <div>
+          <span class="pill {% if meet.status == 'Upcoming' %}pill-upcoming{% else %}pill-done{% endif %}">{{ meet.status }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-paper">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Qualifying &amp; Petition Scores</h2>
+        <p>{{ scores.note }}</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="table-shell">
+        <table>
+          <thead><tr><th>Xcel Division</th><th>Qualifying</th><th>Petition</th></tr></thead>
+          <tbody>
+            {% for row in scores.xcel %}
+            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <div class="table-shell">
+        <table>
+          <thead><tr><th>Development Program</th><th>Qualifying</th><th>Petition</th></tr></thead>
+          <tbody>
+            {% for row in scores.dp %}
+            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>

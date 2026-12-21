@@ -1,0 +1,62 @@
+{
+  "note": "Qualifying and petition scores published by NorCal USAG (petition score is qualifying score + 1.00 using previous season State or Regional scores per USA Gymnastics Rules & Policies).",
+  "xcel": [
+    {
+      "level": "Xcel Bronze",
+      "qualifying": "32.00",
+      "petition": "N/A"
+    },
+    {
+      "level": "Xcel Silver",
+      "qualifying": "32.00",
+      "petition": "N/A"
+    },
+    {
+      "level": "Xcel Gold",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "Xcel Platinum",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "Xcel Diamond",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "Xcel Sapphire",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    }
+  ],
+  "dp": [
+    {
+      "level": "DP Level 6",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "DP Level 7",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "DP Level 8",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "DP Level 9",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    },
+    {
+      "level": "DP Level 10",
+      "qualifying": "32.00",
+      "petition": "33.00"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+layout: base.njk
+permalink: /forms/
+title: Forms & Petitions
+description: Downloadable NorCal USAG State Meet Injury Petition PDFs, Regional Petition checklists, and current SACC contact instructions.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Forms &amp; Petition Procedures</h1>
+    <p>Direct PDF downloads and submission guidance for NorCal State and Region 1 Championship petitions.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="notice-box">
+      <h3>Where to Submit State Petitions</h3>
+      <p>Send completed Injury Petition forms and supporting medical or score documentation to NorCal SACC <strong>{{ site.chairman }}</strong> at <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a> ({{ site.chairman_phone }}). Score verifications may also be emailed to <a href="mailto:{{ site.scores_email }}">{{ site.scores_email }}</a>.</p>
+    </div>
+    <div class="band-head">
+      <div>
+        <h2>Official PDF Downloads</h2>
+        <p>Verified State and Regional petition documents.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      {% for form in forms %}
+      <article class="panel">
+        <div><span class="pill pill-forest">{{ form.category }}</span></div>
+        <h3>{{ form.title }}</h3>
+        <p>{{ form.description }}</p>
+        <div class="panel-actions">
+          <a class="btn-b btn-forest btn-sm-b" href="{{ form.url }}" target="_blank" rel="noopener">Download PDF</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

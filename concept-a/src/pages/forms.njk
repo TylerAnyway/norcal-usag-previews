@@ -1,0 +1,63 @@
+---
+layout: base.njk
+permalink: /forms/
+title: Forms & Petitions
+description: Downloadable NorCal USAG State Meet Injury Petition forms, Regional Petition instructions, and submission procedures.
+---
+<section class="page-banner">
+  <div class="container">
+    <h1>Forms &amp; Petition Procedures</h1>
+    <p>Official State Meet and Regional Championship petition PDFs and submission rules for NorCal coaches.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="callout" style="margin-bottom: 28px;">
+      <h3>Current State Petition Submission Contact</h3>
+      <p>Submit completed State Meet Injury Petition forms and supporting medical or score documentation to NorCal SACC <strong>{{ site.chairman }}</strong> at <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a> ({{ site.chairman_phone }}). Score inquiries may also be sent to <a href="mailto:{{ site.scores_email }}">{{ site.scores_email }}</a>.</p>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>Downloadable Forms &amp; Instructions</h2>
+        <p>Verified direct PDF downloads for the 2026-2027 season.</p>
+      </div>
+    </div>
+    <div class="cards-grid">
+      {% for form in forms %}
+      <article class="card">
+        <div class="card-meta">
+          <span class="badge badge-cat">{{ form.category }}</span>
+        </div>
+        <h3>{{ form.title }}</h3>
+        <p>{{ form.description }}</p>
+        <div class="card-actions">
+          <a class="btn btn-primary btn-sm" href="{{ form.url }}" target="_blank" rel="noopener">Download PDF</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Petition Requirements Summary</h2>
+        <p>Per USA Gymnastics Women's Program Rules &amp; Policies (Chapter 8 for Xcel, Chapter 9 for Development Program).</p>
+      </div>
+    </div>
+    <div class="cards-grid">
+      <article class="card">
+        <h3>State Meet Petitions</h3>
+        <p>Coaches may petition to enter an athlete directly into State Championships if she competed in the same division in the prior season and qualified to State or above with a score at least 1.00 point above the qualifying score (33.00 for Xcel Gold-Sapphire and DP Levels 6-10). Injury petitions require written verification from a licensed medical professional.</p>
+      </article>
+      <article class="card">
+        <h3>Regional Championship Petitions</h3>
+        <p>Regional petitions go to the RTCC (in consultation with RXCC and SACC) and require the petition form, coach request, licensed medical release, and verified current-season sanctioned meet score or prior-year Regional AA score at least 1.00 point above the Regional qualifying score.</p>
+      </article>
+    </div>
+  </div>
+</section>

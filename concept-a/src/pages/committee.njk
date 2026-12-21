@@ -1,0 +1,61 @@
+---
+layout: base.njk
+permalink: /committee/
+title: State Committee & Minutes
+description: Northern California USA Gymnastics State Administrative Committee directory and published meeting minutes.
+---
+<section class="page-banner">
+  <div class="container">
+    <h1>State Administrative Committee</h1>
+    <p>Northern California Women's Program board members, direct phone numbers, and published governance minutes.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Committee Roster</h2>
+        <p>Nine elected and appointed leaders serving Northern California USAG clubs.</p>
+      </div>
+      <a class="btn btn-primary btn-sm" href="mailto:{{ site.chairman_email }}">Email SACC</a>
+    </div>
+    <div class="cards-grid cards-grid-3">
+      {% for member in committee %}
+      <article class="card">
+        <h3>{{ member.name }}</h3>
+        <p class="card-detail"><strong>{{ member.role }}</strong></p>
+        <p class="card-detail">Phone: <a href="tel:{{ member.phone }}">{{ member.phone }}</a></p>
+        {% if member.email %}
+        <p class="card-detail">Email: <a href="mailto:{{ member.email }}">{{ member.email }}</a></p>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Meeting Minutes</h2>
+        <p>Official records of NorCal State Administrative Committee meetings.</p>
+      </div>
+    </div>
+    <div class="cards-grid">
+      {% for m in minutes %}
+      <article class="card">
+        <div class="card-meta">
+          <span class="card-date">{{ m.date }}</span>
+          <span class="badge badge-cat">{{ m.format }}</span>
+        </div>
+        <h3>{{ m.title }}</h3>
+        <div class="card-actions">
+          <a class="btn btn-navy btn-sm" href="{{ m.url }}" target="_blank" rel="noopener">Download Minutes PDF</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
