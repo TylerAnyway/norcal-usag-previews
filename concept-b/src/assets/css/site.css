@@ -306,3 +306,19 @@ tr:last-child td { border-bottom: 0; }
   .masthead-logo { height: 92px; }
   .masthead-name { align-items: flex-start; }
 }
+
+/* r2 mobile fixes: brand text clearance from Menu button, full-width menu drawer */
+@media (max-width: 959px) {
+  .masthead-inner { position: static; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
+  .masthead { position: relative; }
+  .masthead-brand { flex: 1 1 auto; min-width: 0; }
+  .masthead-name { min-width: 0; }
+  .menu-btn { position: static; flex-shrink: 0; }
+  .masthead-nav { left: 0; right: 0; width: auto; }
+}
+@media (max-width: 480px) {
+  .masthead-inner { gap: 12px; }
+  .masthead-brand { gap: 10px; }
+  .masthead-logo { height: 52px; }
+  .masthead-name span { font-size: 0.66rem; letter-spacing: 0.06em; }
+}
