@@ -396,3 +396,10 @@ th { color: #FFFFFF; }
 }
 
 .stat-label { letter-spacing: 0.02em; }
+
+/* Calendar download and subscribe buttons */
+.cal-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+@media (max-width: 520px) {
+  .cal-actions { width: 100%; }
+  .cal-actions a { flex: 1 1 100%; }
+}
