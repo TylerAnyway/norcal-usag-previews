@@ -7,7 +7,7 @@ description: Official Northern California USA Gymnastics and Region 1 announceme
 <section class="page-banner">
   <div class="container">
     <h1>News &amp; Announcements</h1>
-    <p>Latest state committee updates and USA Gymnastics Region 1 notices for Northern California clubs.</p>
+    <p>State committee updates and USA Gymnastics Region 1 notices for Northern California clubs.</p>
   </div>
 </section>
 
@@ -18,15 +18,13 @@ description: Official Northern California USA Gymnastics and Region 1 announceme
       <article class="card">
         <div class="card-meta">
           <span class="card-date">{{ item.date }}</span>
-          <span class="badge badge-cat">{{ item.category }}</span>
+          <span class="badge-group"><span class="badge badge-cat">{{ item.category }}</span>{% if item.status %} <span class="badge badge-closed">{{ item.status }}</span>{% endif %}</span>
         </div>
         <h3>{{ item.title }}</h3>
         <p>{{ item.summary }}</p>
-        {% if item.pdf_url %}
         <div class="card-actions">
-          <a class="btn btn-primary btn-sm" href="{{ item.pdf_url }}" target="_blank" rel="noopener">Download PDF</a>
+          <a class="btn btn-primary btn-sm" href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.action }}</a>
         </div>
-        {% endif %}
       </article>
       {% endfor %}
     </div>

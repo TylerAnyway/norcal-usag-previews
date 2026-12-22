@@ -1,8 +1,8 @@
 [
   {
-    "title": "USA Gymnastics Women's Rules & Policies",
+    "title": "USA Gymnastics Women's Rules & Policies 2026-2027",
     "category": "Rules & Policies",
-    "description": "Current national Women's Program Rules and Policies governing Development and Xcel competition.",
+    "description": "Current national Women's Program Rules and Policies governing Development and Xcel competition, including petition procedures.",
     "url": "https://static.usagym.org/PDFs/Women/Rules/rp/rulespolicies.pdf"
   },
   {
@@ -16,23 +16,5 @@
     "category": "Technical Updates",
     "description": "Official 2026-2027 Xcel Program updates and season guidance.",
     "url": "https://static.usagym.org/PDFs/Women/xcel/26_27update_uo.pdf"
-  },
-  {
-    "title": "USA Gymnastics Safe Sport Policy (2025)",
-    "category": "Safety & Compliance",
-    "description": "Mandatory athlete safety policy, reporting requirements, and club compliance standards.",
-    "url": "https://static.usagym.org/PDFs/safesport/policy2025.pdf"
-  },
-  {
-    "title": "U.S. Center for SafeSport Code (2026)",
-    "category": "Safety & Compliance",
-    "description": "2026 SafeSport Code governing all USA Gymnastics member clubs, coaches, and judges.",
-    "url": "https://static.usagym.org/PDFs/safesport/code_2026.pdf"
-  },
-  {
-    "title": "2026 Women's Judges Testing Information",
-    "category": "Judging",
-    "description": "Current USA Gymnastics Women's Program judges testing dates and requirements.",
-    "url": "https://static.usagym.org/PDFs/Women/Judges/26testing.pdf"
   }
 ]

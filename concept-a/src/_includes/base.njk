@@ -30,12 +30,11 @@
           <li><a href="/state-meets/" {% if page.url == '/state-meets/' %}aria-current="page"{% endif %}>State Meets</a></li>
           <li><a href="/forms/" {% if page.url == '/forms/' %}aria-current="page"{% endif %}>Forms</a></li>
           <li><a href="/committee/" {% if page.url == '/committee/' %}aria-current="page"{% endif %}>Committee</a></li>
-          <li><a href="/judging/" {% if page.url == '/judging/' %}aria-current="page"{% endif %}>Judging &amp; Rules</a></li>
+          <li><a href="/judging/" {% if page.url == '/judging/' %}aria-current="page"{% endif %}>Judging</a></li>
+          <li><a href="/resources/" {% if page.url == '/resources/' %}aria-current="page"{% endif %}>Resources</a></li>
+          <li><a href="/athlete-safety/" {% if page.url == '/athlete-safety/' %}aria-current="page"{% endif %}>Athlete Safety</a></li>
           <li><a href="/news/" {% if page.url == '/news/' %}aria-current="page"{% endif %}>News</a></li>
         </ul>
-        <div class="nav-cta-wrap">
-          <a class="btn btn-primary btn-sm" href="/forms/">Petition Forms</a>
-        </div>
       </nav>
     </div>
   </header>
@@ -54,14 +53,20 @@
           <p>State Chair: {{ site.chairman }} ({{ site.chairman_phone }})</p>
           <p>SACC Email: <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a></p>
           <p>Scores: <a href="mailto:{{ site.scores_email }}">{{ site.scores_email }}</a></p>
+          <div class="footer-safety">
+            <a class="btn btn-primary btn-sm" href="/athlete-safety/">Athlete Safety and Reporting</a>
+          </div>
         </div>
         <div>
           <h2>Quick Links</h2>
           <ul>
-            <li><a href="/state-meets/">2026-2027 State Championships</a></li>
+            <li><a href="/state-meets/">Spring 2027 State Championships</a></li>
+            <li><a href="/state-meets/#region-1">2027 Region 1 Championships</a></li>
             <li><a href="/forms/">State &amp; Regional Petitions</a></li>
             <li><a href="/committee/">Committee &amp; Meeting Minutes</a></li>
             <li><a href="/judging/">Judging Zones &amp; Rules</a></li>
+            <li><a href="/resources/">Programs, Education &amp; Resources</a></li>
+            <li><a href="/athlete-safety/">Athlete Safety</a></li>
             <li><a href="/news/">NorCal &amp; Region 1 News</a></li>
           </ul>
         </div>
@@ -70,12 +75,13 @@
           <ul>
             <li><a href="{{ site.usag_url }}" target="_blank" rel="noopener">USA Gymnastics National Site</a></li>
             <li><a href="https://static.usagym.org/PDFs/Women/Rules/rp/rulespolicies.pdf" target="_blank" rel="noopener">Women's Rules &amp; Policies (PDF)</a></li>
+            <li><a href="https://uscenterforsafesport.org/report-a-concern/" target="_blank" rel="noopener">Report a Concern to the U.S. Center for SafeSport</a></li>
             <li><a href="https://static.usagym.org/PDFs/safesport/code_2026.pdf" target="_blank" rel="noopener">2026 SafeSport Code (PDF)</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        Northern California Women's USA Gymnastics ({{ site.region }}). Built for coaches, athletes, judges, and families.
+        Northern California Women's USA Gymnastics ({{ site.region }}). Information for coaches, athletes, judges, and families.
       </div>
     </div>
   </footer>

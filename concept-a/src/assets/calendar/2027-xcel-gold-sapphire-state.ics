@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northern California USA Gymnastics//Championship Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Xcel Gold-Sapphire State Championships
+BEGIN:VEVENT
+UID:2027-xgsa-state@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:2027 Xcel Gold-Sapphire State Championships
+LOCATION:Visalia Convention Center\, Visalia\, CA
+DESCRIPTION:Xcel Gold\, Platinum\, Diamond & Sapphire. Host: Central Califo
+ rnia Gymnastics Institute (CCGI).
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

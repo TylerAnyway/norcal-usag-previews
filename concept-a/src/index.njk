@@ -1,17 +1,17 @@
 ---
 layout: base.njk
 title: Home
-description: Northern California USA Gymnastics Women's Program hub for 2026-2027 State Championships, qualifying scores, petition forms, judging zones, and committee contacts.
+description: Northern California USA Gymnastics Women's Program hub for Spring 2027 State Championships, qualifying scores, petition forms, judging zones, and committee contacts.
 ---
 <section class="hero">
   <div class="container hero-grid">
     <div>
       <span class="eyebrow">USA Gymnastics Region 1 | 2026-2027 Season</span>
       <h1>Northern California Women's Gymnastics</h1>
-      <p class="hero-lead">Official state championship dates, qualifying scores, petition forms, and committee contacts for Northern California Development Program and Xcel clubs.</p>
+      <p class="hero-lead">Spring 2027 state championship dates, qualifying scores, petition forms, and committee contacts for Northern California Development Program and Xcel clubs.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/state-meets/">2026-2027 State Meets</a>
-        <a class="btn btn-light" href="/forms/">Download Petition Forms</a>
+        <a class="btn btn-primary" href="/state-meets/">Spring 2027 State Meets</a>
+        <a class="btn btn-light" href="/forms/">Petition Forms</a>
       </div>
     </div>
     <div class="hero-card">
@@ -30,6 +30,9 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
           {% endif %}
         {% endfor %}
       </ul>
+      <div class="hero-card-foot">
+        <a class="btn btn-navy btn-sm" href="/state-meets/#region-1">2027 Region 1 Championships</a>
+      </div>
     </div>
   </div>
 </section>
@@ -40,14 +43,14 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
       <div class="quick-card">
         <div>
           <h3>State Championships</h3>
-          <p>Dates, host clubs, venues, and qualifying scores for Fall 2026 and Spring 2027.</p>
+          <p>Dates, host clubs, venues, and calendar downloads for the Spring 2027 State Championships.</p>
         </div>
         <a class="btn btn-navy btn-sm" href="/state-meets/">View Schedule</a>
       </div>
       <div class="quick-card">
         <div>
           <h3>Petition Forms</h3>
-          <p>Injury petitions, Regional Level 6-10 and Xcel instructions, and the 2023-2024 Financial Statement.</p>
+          <p>State and regional petition instructions, the injury petition form, and prior-season regional documents.</p>
         </div>
         <a class="btn btn-navy btn-sm" href="/forms/">Open Forms</a>
       </div>
@@ -60,10 +63,10 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
       </div>
       <div class="quick-card">
         <div>
-          <h3>Judging &amp; Rules</h3>
-          <p>State selection criteria across six NorCal zones, 2026-2027 updates, and SafeSport.</p>
+          <h3>Athlete Safety</h3>
+          <p>Report a concern, confidential support options, safety training, and background screening.</p>
         </div>
-        <a class="btn btn-navy btn-sm" href="/judging/">Read Guidelines</a>
+        <a class="btn btn-navy btn-sm" href="/athlete-safety/">Athlete Safety</a>
       </div>
     </div>
   </div>
@@ -73,23 +76,25 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
   <div class="container">
     <div class="section-head">
       <div>
-        <h2>2026-2027 NorCal State Championships</h2>
-        <p>Five state championship meets serving Development Program Levels 2-10 and Xcel Bronze through Sapphire.</p>
+        <h2>Spring 2027 NorCal State Championships</h2>
+        <p>Three upcoming state championship meets for Xcel Bronze and Silver, Development Program Levels 6-10, and Xcel Gold through Sapphire.</p>
       </div>
       <a class="btn btn-primary btn-sm" href="/state-meets/">Full Meet Details</a>
     </div>
-    <div class="cards-grid">
+    <div class="cards-grid cards-grid-3">
       {% for meet in state_meets %}
-      <article class="card">
-        <div class="card-meta">
-          <span class="card-date">{{ meet.dates }}</span>
-          <span class="badge {% if meet.status == 'Upcoming' %}badge-upcoming{% else %}badge-completed{% endif %}">{{ meet.status }}</span>
-        </div>
-        <h3>{{ meet.title }}</h3>
-        <p class="card-detail"><strong>Host:</strong> {{ meet.host }}</p>
-        <p class="card-detail"><strong>Venue:</strong> {{ meet.venue }}, {{ meet.city }}</p>
-        <p>{{ meet.levels }}</p>
-      </article>
+        {% if meet.status == "Upcoming" %}
+        <article class="card">
+          <div class="card-meta">
+            <span class="card-date">{{ meet.dates }}</span>
+            <span class="badge badge-upcoming">Upcoming</span>
+          </div>
+          <h3>{{ meet.title }}</h3>
+          <p class="card-detail"><strong>Host:</strong> {{ meet.host }}</p>
+          <p class="card-detail"><strong>Venue:</strong> {{ meet.venue }}, {{ meet.city }}</p>
+          <p>{{ meet.levels }}</p>
+        </article>
+        {% endif %}
       {% endfor %}
     </div>
   </div>
@@ -100,36 +105,11 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
     <div class="section-head">
       <div>
         <h2>State Qualifying &amp; Petition Scores</h2>
-        <p>{{ scores.note }}</p>
+        <p>Reference scores by division. 2026-27 scores are pending NorCal confirmation.</p>
       </div>
       <a class="btn btn-navy btn-sm" href="/forms/">Petition Instructions</a>
     </div>
-    <div class="cards-grid">
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Xcel Division</th><th>State Qualifying</th><th>Petition Score</th></tr>
-          </thead>
-          <tbody>
-            {% for row in scores.xcel %}
-            <tr><td>{{ row.level }}</td><td class="num">{{ row.qualifying }}</td><td class="num">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Development Program</th><th>State Qualifying</th><th>Petition Score</th></tr>
-          </thead>
-          <tbody>
-            {% for row in scores.dp %}
-            <tr><td>{{ row.level }}</td><td class="num">{{ row.qualifying }}</td><td class="num">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-    </div>
+    {% include "scores.njk" %}
   </div>
 </section>
 
@@ -138,7 +118,7 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
     <div class="section-head">
       <div>
         <h2>Latest NorCal &amp; Region 1 Updates</h2>
-        <p>Official governance notices, bid updates, and seasonal guidance.</p>
+        <p>State committee notices and Region 1 announcements.</p>
       </div>
       <a class="btn btn-navy btn-sm" href="/news/">All Announcements</a>
     </div>
@@ -148,10 +128,13 @@ description: Northern California USA Gymnastics Women's Program hub for 2026-202
         <article class="card">
           <div class="card-meta">
             <span class="card-date">{{ item.date }}</span>
-            <span class="badge badge-cat">{{ item.category }}</span>
+            <span class="badge-group"><span class="badge badge-cat">{{ item.category }}</span>{% if item.status %} <span class="badge badge-closed">{{ item.status }}</span>{% endif %}</span>
           </div>
           <h3>{{ item.title }}</h3>
           <p>{{ item.summary }}</p>
+          <div class="card-actions">
+            <a class="btn btn-navy btn-sm" href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.action }}</a>
+          </div>
         </article>
         {% endif %}
       {% endfor %}

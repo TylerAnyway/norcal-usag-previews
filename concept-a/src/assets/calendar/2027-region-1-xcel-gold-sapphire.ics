@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northern California USA Gymnastics//Championship Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Region 1 Xcel Gold-Sapphire Regional Championships
+BEGIN:VEVENT
+UID:2027-r1-xcel@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:2027 Region 1 Xcel Gold-Sapphire Regional Championships
+LOCATION:Ontario\, CA
+DESCRIPTION:Region 1 Championships. Host: Winner's Gymnastics.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

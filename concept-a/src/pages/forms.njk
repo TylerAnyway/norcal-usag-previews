@@ -2,38 +2,190 @@
 layout: base.njk
 permalink: /forms/
 title: Forms & Petitions
-description: Downloadable NorCal USAG State Meet Injury Petition forms, Regional Petition instructions, and submission procedures.
+description: NorCal USAG State and Regional petition instructions, the injury petition form, the 2026 Floor Exercise Music Approval Form, and prior-season regional petition documents.
 ---
 <section class="page-banner">
   <div class="container">
     <h1>Forms &amp; Petition Procedures</h1>
-    <p>Official State Meet and Regional Championship petition PDFs and submission rules for NorCal coaches.</p>
+    <p>State petition instructions, regional petition instructions, score inquiries, and petition documents for NorCal coaches.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="callout" style="margin-bottom: 28px;">
-      <h3>Current State Petition Submission Contact</h3>
-      <p>Submit completed State Meet Injury Petition forms and supporting medical or score documentation to NorCal SACC <strong>{{ site.chairman }}</strong> at <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a> ({{ site.chairman_phone }}). Score inquiries may also be sent to <a href="mailto:{{ site.scores_email }}">{{ site.scores_email }}</a>.</p>
+    <div class="callout callout-pending">
+      <h3>2027 petition guidance pending</h3>
+      <p>NorCal has not yet published 2026-27 petition instructions. The old NorCal Forms page, the regional petition PDFs, and earlier versions of this site list different recipients and deadlines. <strong>2027 recipient and deadline confirmation pending - verify with State Chair before sending athlete records.</strong> Contact <a href="/committee/">State Chair {{ site.chairman }}</a> ({{ site.chairman_phone }}, <a href="mailto:{{ site.chairman_email }}">{{ site.chairman_email }}</a>).</p>
     </div>
 
+    <div class="cards-grid cards-grid-3 instruction-grid">
+      <article class="card" id="state-petitions">
+        <h3>State Petition Instructions</h3>
+        <p>State petitions are submitted to the State Administrative Committee Chairman (SACC), with final approval by the State Administrative Committee.</p>
+        <p><span class="badge badge-pending">2027 recipient and deadline confirmation pending</span></p>
+        <div class="card-actions"><a class="btn btn-navy btn-sm" href="/committee/">Verify with State Chair</a></div>
+      </article>
+      <article class="card" id="regional-petitions">
+        <h3>Regional Petition Instructions</h3>
+        <p>Regional petitions are handled by the Regional Technical Committee Chairman (RTCC), in consultation with the regional program chair and the SACC.</p>
+        <p><span class="badge badge-pending">2027 recipient and deadline confirmation pending</span></p>
+        <div class="card-actions"><a class="btn btn-navy btn-sm" href="/committee/">Verify with State Chair</a></div>
+      </article>
+      <article class="card" id="score-inquiries">
+        <h3>General Score Inquiries</h3>
+        <p>Questions about posted scores or score verification go to the NorCal scores address. This is separate from petition submissions.</p>
+        <div class="card-actions"><a class="btn btn-navy btn-sm" href="mailto:{{ site.scores_email }}">Email Score Inquiries</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="state-form">
+  <div class="container">
     <div class="section-head">
       <div>
-        <h2>Downloadable Forms &amp; Instructions</h2>
-        <p>Verified direct PDF downloads for the 2026-2027 season.</p>
+        <h2>State Injury Petition Form</h2>
+        <p>Confirm with the State Chair that this form is still accepted for 2026-27 before submitting.</p>
+      </div>
+    </div>
+    <article class="card card-wide">
+      <div class="card-meta">
+        <span class="badge badge-cat">State Petitions</span>
+        <span class="badge badge-pending">{{ forms.state_form.label }}</span>
+      </div>
+      <h3>{{ forms.state_form.title }}</h3>
+      <p>{{ forms.state_form.description }}</p>
+      <div class="card-actions">
+        <a class="btn btn-primary btn-sm" href="{{ forms.state_form.url }}" target="_blank" rel="noopener">Download Injury Petition Form (PDF)</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="petition-breakdown">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Petition Requirements by Type</h2>
+        <p>Summarized from the current <a href="https://static.usagym.org/PDFs/Women/Rules/rp/rulespolicies.pdf" target="_blank" rel="noopener">2026-2027 Women's Rules &amp; Policies (PDF)</a>, Chapter 8 (Xcel) and Chapter 9 (Development Program). NorCal recipients and calendar deadlines for 2027 are pending confirmation.</p>
+      </div>
+    </div>
+
+    <div class="petition-block">
+      <h3>State Championships: Xcel and Development Program</h3>
+      <dl class="spec-list">
+        <dt>Eligibility</dt>
+        <dd>The athlete is unable to compete at a Sectional or local State-qualifying meet, or cannot compete all-around, because of injury, illness, or family tragedy. No petitions are allowed if qualification to State is by percentage or by a set number of athletes rather than by score.</dd>
+        <dt>Qualifying evidence</dt>
+        <dd>Results of one sanctioned meet from the current season showing a score equal to or greater than the State qualifying score. If the athlete competed in the same division the previous season and qualified to State or above, previous-year scores from State or above may be used.</dd>
+        <dt>Required documents</dt>
+        <dd>Completed Injury Petition Form, score results, and the coach's submission on behalf of the athlete.</dd>
+        <dt>Recipient</dt>
+        <dd>State Administrative Committee Chairman (SACC). <span class="badge badge-pending">2027 recipient confirmation pending</span></dd>
+        <dt>Deadline and time zone</dt>
+        <dd>Sent electronically no later than the Wednesday after the last qualifying meet. The prior NorCal page listed 3 days after the last qualifying meet. <span class="badge badge-pending">2027 deadline confirmation pending</span></dd>
+        <dt>Medical release</dt>
+        <dd>Written verification of the illness or injury from a licensed medical professional, including the date of release to return to gymnastics.</dd>
+        <dt>Athletes without prior-season scores</dt>
+        <dd>Special circumstances: if the athlete also lacks scores from the prior season because of injury, but previously qualified to and competed at State or above in the same division, the SACC may consider the petition. It must include prior State or Regional results at least 1.00 above the current State qualifying score, the medical verification, and a current video.</dd>
+      </dl>
+    </div>
+
+    <div class="petition-block">
+      <h3>Regional Championships: Xcel and Development Program Levels 6-10</h3>
+      <dl class="spec-list">
+        <dt>Eligibility</dt>
+        <dd>The athlete is unable to compete at the State Championships, or cannot compete all-around at State, because of injury or illness before or during State. No petitions are allowed if qualification to Regionals is by percentage or by a set number of athletes.</dd>
+        <dt>Qualifying evidence</dt>
+        <dd>At least one pre-State sanctioned meet result from the current season, in the division being petitioned, at least 1.00 above the Regional qualifying score. Prior-year Regional scores may be used where the Rules &amp; Policies allow it for that level or division.</dd>
+        <dt>Required documents</dt>
+        <dd>Completed Injury Petition Form, the coach's written request, and official results.</dd>
+        <dt>Recipient</dt>
+        <dd>Sent to the SACC, RACC, and RTCC. <span class="badge badge-pending">2027 recipient confirmation pending</span></dd>
+        <dt>Deadline and time zone</dt>
+        <dd>Petition form and official results by 5:00 PM local time the Monday after the State Championships. All other documents, including the physician's note, by 5:00 PM local time the Wednesday after State.</dd>
+        <dt>Medical release</dt>
+        <dd>Written verification from a licensed medical professional of the illness or injury and the date of release to return to gymnastics.</dd>
+        <dt>Athletes without prior-season scores</dt>
+        <dd>Special circumstances: if the athlete lacks scores from both the current and prior season because of injury, but previously qualified to and competed at Regionals (or, for Levels 9 and 10, Easterns, Westerns, or Nationals) in the same division, the RTCC may consider the petition with prior results, a current video sent to both regional officers, and the medical verification.</dd>
+      </dl>
+    </div>
+
+    <div class="petition-block">
+      <h3>Individual Event Specialist (IES) Regional Petitions</h3>
+      <dl class="spec-list">
+        <dt>Eligibility</dt>
+        <dd>IES athletes may petition to Level 9 or 10 Regional Championships. The 2025-26 regional documents covered Level 9 and 10 IES and Xcel Diamond and Sapphire IES.</dd>
+        <dt>Qualifying evidence</dt>
+        <dd>Under the 2026-2027 Rules &amp; Policies, an IES event score must be at least 0.25 above the current Regional qualifying score. The 2025-26 regional documents listed 9.25 or higher.</dd>
+        <dt>Required documents</dt>
+        <dd>Completed Injury Petition Form, event results, and the coach's written request.</dd>
+        <dt>Recipient</dt>
+        <dd>Sent to the SACC, RACC, and RTCC. <span class="badge badge-pending">2027 recipient confirmation pending</span></dd>
+        <dt>Deadline and time zone</dt>
+        <dd>Same regional deadlines: petition form and results by 5:00 PM local time the Monday after State, and other documents by 5:00 PM local time the Wednesday after State. <span class="badge badge-pending">2027 deadline confirmation pending</span></dd>
+        <dt>Medical release</dt>
+        <dd>Licensed medical professional's note verifying the illness or injury and the date of release to return.</dd>
+        <dt>Athletes without prior-season scores</dt>
+        <dd>Not addressed separately for IES in the Rules &amp; Policies. <span class="badge badge-pending">2027 guidance pending</span></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="scores">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>State Qualifying &amp; Petition Scores</h2>
+        <p>Reference scores by division. 2026-27 scores are pending NorCal confirmation.</p>
+      </div>
+    </div>
+    {% include "scores.njk" %}
+  </div>
+</section>
+
+<section class="section" id="floor-music">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>Floor Exercise Music Approval</h2>
+        <p>Source: <a href="{{ forms.floor_music.source_url }}" target="_blank" rel="noopener">Region 1, Floor Exercise Music Approval Form</a>.</p>
+      </div>
+    </div>
+    <article class="card card-wide">
+      <div class="card-meta">
+        <span class="badge badge-cat">Region 1</span>
+        <span class="badge badge-upcoming">{{ forms.floor_music.label }}</span>
+      </div>
+      <h3>{{ forms.floor_music.title }}</h3>
+      <p>{{ forms.floor_music.description }}</p>
+      <div class="card-actions">
+        <a class="btn btn-primary btn-sm" href="{{ forms.floor_music.url }}" target="_blank" rel="noopener">Download Music Approval Form (PDF)</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section-alt" id="regional-archive">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2>2025-26 Regional Petition Documents (Archive - 2027 guidance pending)</h2>
+        <p>These four regional instruction documents were written for the 2025-26 season and the 2026 Region 1 Championships. They are kept for reference only. Do not use their recipients or deadlines for 2027 until NorCal confirms 2026-27 instructions.</p>
       </div>
     </div>
     <div class="cards-grid">
-      {% for form in forms %}
+      {% for doc in forms.regional_archive %}
       <article class="card">
         <div class="card-meta">
-          <span class="badge badge-cat">{{ form.category }}</span>
+          <span class="badge badge-cat">Regional Petitions</span>
+          <span class="badge badge-completed">2025-26 Archive</span>
         </div>
-        <h3>{{ form.title }}</h3>
-        <p>{{ form.description }}</p>
+        <h3>{{ doc.title }}</h3>
+        <p>{{ doc.dates }}</p>
         <div class="card-actions">
-          <a class="btn btn-primary btn-sm" href="{{ form.url }}" target="_blank" rel="noopener">Download PDF</a>
+          <a class="btn btn-navy btn-sm" href="{{ doc.url }}" target="_blank" rel="noopener">Open 2025-26 Document (PDF)</a>
         </div>
       </article>
       {% endfor %}
@@ -41,23 +193,23 @@ description: Downloadable NorCal USAG State Meet Injury Petition forms, Regional
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section" id="financial">
   <div class="container">
     <div class="section-head">
       <div>
-        <h2>Petition Requirements Summary</h2>
-        <p>Per USA Gymnastics Women's Program Rules &amp; Policies (Chapter 8 for Xcel, Chapter 9 for Development Program).</p>
+        <h2>Financial Statement</h2>
       </div>
     </div>
-    <div class="cards-grid">
-      <article class="card">
-        <h3>State Meet Petitions</h3>
-        <p>Coaches may petition to enter an athlete directly into State Championships if she competed in the same division in the prior season and qualified to State or above with a score at least 1.00 point above the qualifying score (33.00 for Xcel Gold-Sapphire and DP Levels 6-10). Injury petitions require written verification from a licensed medical professional.</p>
-      </article>
-      <article class="card">
-        <h3>Regional Championship Petitions</h3>
-        <p>Regional petitions go to the RTCC (in consultation with RXCC and SACC) and require the petition form, coach request, licensed medical release, and verified current-season sanctioned meet score or prior-year Regional AA score at least 1.00 point above the Regional qualifying score.</p>
-      </article>
-    </div>
+    <article class="card card-wide">
+      <div class="card-meta">
+        <span class="badge badge-cat">State Finances</span>
+      </div>
+      <h3>{{ forms.financial.title }}</h3>
+      <p><span class="badge badge-pending">{{ forms.financial.label }}</span></p>
+      <p>{{ forms.financial.description }}</p>
+      <div class="card-actions">
+        <a class="btn btn-navy btn-sm" href="{{ forms.financial.url }}" target="_blank" rel="noopener">Download 2023-24 Statement (PDF)</a>
+      </div>
+    </article>
   </div>
 </section>

@@ -39,7 +39,7 @@ description: Northern California USA Gymnastics State Administrative Committee d
   <div class="container">
     <div class="section-head">
       <div>
-        <h2>Meeting Minutes</h2>
+        <h2>Meeting Minutes &amp; Financial Records</h2>
         <p>Official records of NorCal State Administrative Committee meetings.</p>
       </div>
     </div>
@@ -56,6 +56,17 @@ description: Northern California USA Gymnastics State Administrative Committee d
         </div>
       </article>
       {% endfor %}
+      <article class="card">
+        <div class="card-meta">
+          <span class="badge badge-cat">State Finances</span>
+        </div>
+        <h3>{{ forms.financial.title }}</h3>
+        <p><span class="badge badge-pending">{{ forms.financial.label }}</span></p>
+        <p>{{ forms.financial.description }}</p>
+        <div class="card-actions">
+          <a class="btn btn-navy btn-sm" href="{{ forms.financial.url }}" target="_blank" rel="noopener">Download 2023-24 Statement (PDF)</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
