@@ -1,15 +1,19 @@
 {
-  "note": "Qualifying and petition scores published by NorCal USAG (petition score is qualifying score + 1.00 using previous season State or Regional scores per USA Gymnastics Rules & Policies).",
+  "label": "2025-26 Reference (2027 guidance pending)",
+  "source": "norcalusag.com/state-meets",
+  "source_url": "https://www.norcalusag.com/state-meets",
+  "verified": "Dec 21, 2026",
+  "note": "NorCal labels these State Championship qualifying scores 2025/2026. They are shown here for reference only. 2026-27 qualifying and petition scores have not been confirmed in writing by NorCal.",
   "xcel": [
     {
       "level": "Xcel Bronze",
       "qualifying": "32.00",
-      "petition": "N/A"
+      "petition": "Pending 2027 confirmation"
     },
     {
       "level": "Xcel Silver",
       "qualifying": "32.00",
-      "petition": "N/A"
+      "petition": "Pending 2027 confirmation"
     },
     {
       "level": "Xcel Gold",
@@ -57,6 +61,24 @@
       "level": "DP Level 10",
       "qualifying": "32.00",
       "petition": "33.00"
+    }
+  ],
+  "pending": [
+    {
+      "item": "2026-27 qualifying and petition scores for all listed divisions",
+      "status": "Pending 2027 confirmation"
+    },
+    {
+      "item": "Levels 2-5 State Championship requirements",
+      "status": "Pending 2027 confirmation"
+    },
+    {
+      "item": "Bronze and Silver petition eligibility",
+      "status": "Pending 2027 confirmation"
+    },
+    {
+      "item": "Region 1 regional qualifying and petition thresholds",
+      "status": "Pending 2027 confirmation"
     }
   ]
 }

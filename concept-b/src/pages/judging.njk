@@ -2,20 +2,21 @@
 layout: base.njk
 permalink: /judging/
 title: Judging, Rules & Safety
-description: NorCal USAG judging selection criteria, six geographic zones, 2026-2027 technical updates, and SafeSport compliance documents.
+description: NorCal USAG judging selection criteria, six geographic zones, judge training, accreditation, NAWGJ, and 2026-2027 rules documents.
 ---
 <section class="page-intro">
   <div class="wrap">
     <h1>Judging, Rules &amp; Compliance</h1>
-    <p>State championship panel selection criteria, NorCal judging zones, 2026-2027 technical updates, and SafeSport standards.</p>
+    <p>State championship panel selection criteria, NorCal judging zones, judge training and accreditation, and rules documents.</p>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <div class="notice-box">
+    <div class="notice-box" id="gymjas-availability">
       <h3>State Championship Panel Selection</h3>
       <p>The SACC, Assignor, and State Judging Director Julie Andrews (925-640-9976) assign state judges based on rating, experience, leadership, CPE completion, current-season assignments, and Gymjas availability across all six NorCal zones.</p>
+      <p class="notice-more"><strong>Judges: submit your availability in Gymjas by the requested deadline.</strong> Availability submitted after the deadline may not be considered for state meet assignments.</p>
     </div>
     <div class="band-head">
       <div>
@@ -34,16 +35,63 @@ description: NorCal USAG judging selection criteria, six geographic zones, 2026-
   </div>
 </section>
 
-<section class="band band-paper">
+<section class="band band-paper" id="judge-training">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Judge Training &amp; Accreditation</h2>
+        <p>Official USA Gymnastics and NAWGJ resources for current and new judges.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <article class="panel">
+        <span class="pill pill-navy self-start">Judging</span>
+        <h3>USA Gymnastics Women's Judges</h3>
+        <p>School of Judging information, accreditation requirements, technical updates, and judges' forms.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/women/judges/" target="_blank" rel="noopener">School of Judging &amp; Judges</a></div>
+      </article>
+      <article class="panel">
+        <span class="pill pill-navy self-start">Accreditation</span>
+        <h3>Judging Accreditation</h3>
+        <p>Registration and additional information for Women's judging accreditation. The accreditation year runs August 1 to July 31.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://members.usagym.org/pages/women/pages/judging_accreditation.html" target="_blank" rel="noopener">Accreditation Information</a></div>
+      </article>
+      <article class="panel">
+        <span class="pill pill-navy self-start">Courses</span>
+        <h3>Online Judging Courses</h3>
+        <p>Current online judging courses in the USA Gymnastics course catalog.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/education/courses/#judging" target="_blank" rel="noopener">Online Judging Courses</a></div>
+      </article>
+      <article class="panel">
+        <span class="pill pill-navy self-start">NAWGJ</span>
+        <h3>National Association of Women's Gymnastics Judges</h3>
+        <p>NAWGJ provides judging education and contact information for the State Judging Director in your area.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://nawgj.org/" target="_blank" rel="noopener">NAWGJ Website</a></div>
+      </article>
+    </div>
+    <details class="archive-block archive-spaced">
+      <summary>2026 Judges Testing Dates (Archive - expired)</summary>
+      <div class="archive-body">
+        <p class="section-note">The 2026 Women's Brevet and National Judges testing dates (June to August 2026) have passed. The document is kept for reference until 2027 testing information is published.</p>
+        <div class="panel-actions">
+          <a class="btn-b btn-navy btn-sm-b" href="https://static.usagym.org/PDFs/Women/Judges/26testing.pdf" target="_blank" rel="noopener">Open 2026 Testing Information (PDF)</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap">
     <div class="band-head">
       <div>
         <h2>Rules, Updates &amp; SafeSport PDFs</h2>
-        <p>Verified 2026-2027 national rules and safety policies.</p>
+        <p>Current 2026-2027 national rules and safety policies. More program and education links are on the <a href="/resources/">Resources</a> page.</p>
       </div>
     </div>
     <div class="grid-2">
       {% for doc in rules %}
+        {% if "Judges Testing" not in doc.title %}
       <article class="panel">
         <div><span class="pill pill-navy">{{ doc.category }}</span></div>
         <h3>{{ doc.title }}</h3>
@@ -52,6 +100,7 @@ description: NorCal USAG judging selection criteria, six geographic zones, 2026-
           <a class="btn-b btn-navy btn-sm-b" href="{{ doc.url }}" target="_blank" rel="noopener">Open PDF</a>
         </div>
       </article>
+        {% endif %}
       {% endfor %}
     </div>
   </div>

@@ -1,72 +1,155 @@
 ---
 layout: base.njk
 permalink: /state-meets/
-title: 2026-2027 State Meets
-description: 2026-2027 Northern California USAG State Championships schedule, host clubs, venues, and qualifying scores.
+title: Spring 2027 State Meets
+description: Spring 2027 Northern California USAG State Championships and 2027 Region 1 Championships, calendar downloads, spectator admission, and qualifying scores.
 ---
 <section class="page-intro">
   <div class="wrap">
-    <h1>2026-2027 State Championships</h1>
-    <p>Complete Northern California Women's State Championship schedule, host clubs, venues, and qualifying score standards.</p>
+    <h1>Spring 2027 State Championships</h1>
+    <p>Upcoming Northern California state meets, the 2027 Region 1 Championships, calendar downloads, spectator admission, and qualifying scores.</p>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="spring-2027">
   <div class="wrap">
     <div class="band-head">
       <div>
-        <h2>Season Schedule</h2>
-        <p>Fall 2026 and Spring 2027 championship hosts across Northern California.</p>
+        <h2>Upcoming Spring 2027 State Meets</h2>
+        <p>Three NorCal Women's State Championships remain in the 2026-2027 season.</p>
       </div>
-      <a class="btn-b btn-red btn-sm-b" href="/forms/">Petition Forms</a>
+      <a class="btn-b btn-red btn-sm-b" href="/assets/calendar/norcal-2027-championships.ics" download>Download All 2027 Dates (.ics)</a>
     </div>
     <div class="schedule-list">
       {% for meet in state_meets %}
-      <div class="schedule-row">
-        <div class="sched-date">{{ meet.dates }}</div>
-        <div class="sched-main">
-          <h3>{{ meet.title }}</h3>
-          <p>{{ meet.levels }} | {{ meet.venue }}, {{ meet.city }}</p>
+        {% if meet.status == "Upcoming" %}
+        <div class="schedule-row schedule-row-cal">
+          <div class="sched-date">{{ meet.dates }}</div>
+          <div class="sched-main">
+            <h3>{{ meet.title }}</h3>
+            <p>{{ meet.levels }} | {{ meet.venue }}, {{ meet.city }}</p>
+          </div>
+          <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
+          <div>
+            <span class="pill pill-upcoming">Upcoming</span>
+          </div>
+          <div class="sched-cal">
+            <a class="btn-b btn-navy btn-sm-b" href="/assets/calendar/{{ meet.ics }}" download>Add to Calendar (.ics)</a>
+          </div>
         </div>
-        <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
-        <div>
-          <span class="pill {% if meet.status == 'Upcoming' %}pill-upcoming{% else %}pill-done{% endif %}">{{ meet.status }}</span>
-        </div>
-      </div>
+        {% endif %}
       {% endfor %}
+    </div>
+    <p class="section-note">Calendar files (.ics) open in Apple Calendar, Google Calendar, and Outlook. Session times are set by the host club and will be added when published.</p>
+  </div>
+</section>
+
+<section class="band band-paper" id="region-1">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>2027 Region 1 Championships</h2>
+        <p>Host sites and dates awarded by the Region 1 Committee. Source: <a href="https://www.region-one-gymnastics.com/news_article/show/1354894" target="_blank" rel="noopener">Region 1, 2027 Regional Championships Bids Awarded</a>.</p>
+      </div>
+    </div>
+    <div class="table-shell">
+      <table>
+        <thead>
+          <tr><th>Program</th><th>2027 Dates</th><th>Location</th><th>Host</th><th>Calendar</th></tr>
+        </thead>
+        <tbody>
+          {% for r in region1 %}
+          <tr>
+            <td>{{ r.program }}</td>
+            <td>{{ r.dates }}</td>
+            <td>{{ r.city }}</td>
+            <td>{{ r.host }}</td>
+            <td><a class="btn-b btn-navy btn-sm-b nowrap" href="/assets/calendar/{{ r.ics }}" download>Add to Calendar (.ics)</a></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<section class="band band-paper">
+<section class="band" id="admission">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Spectator Admission</h2>
+        <p><span class="season-label">{{ admission.label }}</span></p>
+      </div>
+      <a class="btn-b btn-navy btn-sm-b" href="{{ admission.source_url }}" target="_blank" rel="noopener">Read Nov 2025 Minutes (PDF)</a>
+    </div>
+    <div class="table-shell table-narrow">
+      <table>
+        <thead>
+          <tr><th>Admission</th><th>Adults (13+)</th><th>Children 4-12 and Seniors 65+</th></tr>
+        </thead>
+        <tbody>
+          {% for row in admission.rows %}
+          <tr><td>{{ row.type }}</td><td class="score-val">{{ row.adults }}</td><td class="score-val">{{ row.kids }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="section-note">These rates were confirmed in the November 4, 2025 committee minutes. 2027 admission rates are pending NorCal confirmation. Questions: <a href="/committee/">contact the State Committee</a>.</p>
+  </div>
+</section>
+
+<section class="band band-paper" id="bronze-silver-pilot">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Xcel Bronze and Silver Pilot</h2>
+      </div>
+      <a class="btn-b btn-navy btn-sm-b" href="https://www.norcalusag.com/news_article/show/1356888" target="_blank" rel="noopener">Read NorCal Announcement</a>
+    </div>
+    <div class="notice-box">
+      <h3>Two competitive seasons, two State Championships</h3>
+      <p>In November 2025, the NorCal State Administrative Committee approved holding two Xcel Bronze and Silver competitive seasons, each ending in a NorCal State Championship. The structure is a two-year pilot program that began in Fall 2026, with a formal review after the first year.</p>
+      <p class="notice-more">NorCal's announcement calls the two seasons Fall and Winter, while the published 2027 schedule lists the March 13-14, 2027 meet as the Xcel Bronze and Silver Spring State Championships. <span class="pill pill-pending">Winter and spring season terminology: 2027 confirmation pending</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="scores">
   <div class="wrap">
     <div class="band-head">
       <div>
         <h2>Qualifying &amp; Petition Scores</h2>
-        <p>{{ scores.note }}</p>
+        <p>Reference scores by division. 2026-27 scores are pending NorCal confirmation.</p>
       </div>
+      <a class="btn-b btn-red btn-sm-b" href="/forms/">Petition Instructions</a>
     </div>
-    <div class="grid-2">
-      <div class="table-shell">
-        <table>
-          <thead><tr><th>Xcel Division</th><th>Qualifying</th><th>Petition</th></tr></thead>
-          <tbody>
-            {% for row in scores.xcel %}
-            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
+    {% include "scores.njk" %}
+  </div>
+</section>
+
+<section class="band band-paper" id="prior-fall-2026">
+  <div class="wrap">
+    <details class="archive-block">
+      <summary>Prior Fall 2026 Meets (Archive)</summary>
+      <div class="archive-body">
+        <div class="schedule-list">
+          {% for meet in state_meets %}
+            {% if meet.status == "Completed" %}
+            <div class="schedule-row">
+              <div class="sched-date">{{ meet.dates }}</div>
+              <div class="sched-main">
+                <h3>{{ meet.title }}</h3>
+                <p>{{ meet.levels }} | {{ meet.venue }}, {{ meet.city }}</p>
+              </div>
+              <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
+              <div>
+                <span class="pill pill-done">Completed</span>
+              </div>
+            </div>
+            {% endif %}
+          {% endfor %}
+        </div>
       </div>
-      <div class="table-shell">
-        <table>
-          <thead><tr><th>Development Program</th><th>Qualifying</th><th>Petition</th></tr></thead>
-          <tbody>
-            {% for row in scores.dp %}
-            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-    </div>
+    </details>
   </div>
 </section>

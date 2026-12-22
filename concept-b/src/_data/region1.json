@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2027-r1-l8-10",
+    "program": "Levels 8-10",
+    "title": "2027 Region 1 Levels 8-10 Regional Championships",
+    "dates": "April 9-11, 2027",
+    "start": "20270409",
+    "end": "20270412",
+    "city": "Pleasanton, CA",
+    "host": "Pacific West Gymnastics",
+    "ics": "2027-region-1-levels-8-10.ics"
+  },
+  {
+    "id": "2027-r1-l6-7",
+    "program": "Levels 6-7",
+    "title": "2027 Region 1 Levels 6-7 Regional Championships",
+    "dates": "April 16-18, 2027",
+    "start": "20270416",
+    "end": "20270419",
+    "city": "Glendale, AZ",
+    "host": "Arizona Dynamics",
+    "ics": "2027-region-1-levels-6-7.ics"
+  },
+  {
+    "id": "2027-r1-xcel",
+    "program": "Xcel Gold-Sapphire",
+    "title": "2027 Region 1 Xcel Gold-Sapphire Regional Championships",
+    "dates": "April 23-25, 2027",
+    "start": "20270423",
+    "end": "20270426",
+    "city": "Ontario, CA",
+    "host": "Winner's Gymnastics",
+    "ics": "2027-region-1-xcel-gold-sapphire.ics"
+  }
+]

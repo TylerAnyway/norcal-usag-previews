@@ -1,0 +1,26 @@
+{
+  "label": "Historical Rates (Nov 2025 Minutes - 2027 confirmation pending)",
+  "source_url": "https://cdn3.sportngin.com/attachments/document/fd63-3539326/State_Administrative_Committee_Meeting_-_Nov_4__2025.pdf",
+  "rows": [
+    {
+      "type": "Session",
+      "adults": "$20",
+      "kids": "$15"
+    },
+    {
+      "type": "Day",
+      "adults": "$30",
+      "kids": "$25"
+    },
+    {
+      "type": "Weekend",
+      "adults": "$50",
+      "kids": "$40"
+    },
+    {
+      "type": "Three-day weekend",
+      "adults": "$75",
+      "kids": "$55"
+    }
+  ]
+}

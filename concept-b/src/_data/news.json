@@ -3,43 +3,66 @@
     "title": "Floor Exercise Music Approval Form Available",
     "date": "August 11, 2026",
     "category": "Region 1",
-    "summary": "Region 1 published the updated Floor Exercise Music Approval Form for the 2026-2027 season."
+    "summary": "Region 1 published the updated Floor Exercise Music Approval Form. Effective May 2026, coaches email the completed form with a copy of the music to the Women's National Music Approval Committee.",
+    "href": "/forms/#floor-music",
+    "action": "Get the Music Form",
+    "external": false
   },
   {
     "title": "Call for Nominations: State Administrative Committee",
     "date": "August 1, 2026",
     "category": "NorCal",
-    "summary": "Nomination window for two-year State Administrative Committee terms commencing prior to September 1, 2026, submitted to SACC Penny Moyce at norcalsacc@gmail.com."
+    "status": "Closed",
+    "summary": "Nominations for six at-large State Administrative Committee positions were due August 14, 2026. The nomination window is closed.",
+    "href": "https://www.norcalusag.com/news_article/show/1364734",
+    "action": "Read the Nomination Notice",
+    "external": true
   },
   {
-    "title": "2026 Region 1 Training Camps Announced",
+    "title": "2026 Region 1 Training Camps",
     "date": "April 23, 2026",
     "category": "Region 1",
-    "summary": "Region 1 released dates and clinic details for regional training camps serving Northern California athletes and coaches."
+    "status": "Closed",
+    "summary": "Region 1 offered five 2026 training camps, ending with the NorCal Basics Camp in Rocklin on December 5-6, 2026. All 2026 camps have taken place.",
+    "href": "https://www.region-one-gymnastics.com/camps-clinics",
+    "action": "Region 1 Camps and Clinics",
+    "external": true
   },
   {
     "title": "2027 Regional Championships Bids Awarded",
     "date": "February 10, 2026",
     "category": "Region 1",
-    "summary": "Region 1 announced host sites and dates for the 2027 Regional Championships."
+    "summary": "Region 1 announced host sites and dates for the 2027 Regional Championships in Pleasanton, CA, Glendale, AZ, and Ontario, CA.",
+    "href": "/state-meets/#region-1",
+    "action": "View 2027 Region 1 Schedule",
+    "external": false
   },
   {
     "title": "2026/2027 State Championship Meet Bids",
     "date": "January 14, 2026",
     "category": "NorCal",
-    "summary": "NorCal opened hosting bids for the 2026-2027 State Championships, now awarded across McClellan Park, Vallejo, Santa Rosa, Oakland, and Visalia."
+    "status": "Closed",
+    "summary": "Hosting bids for the 2026-2027 State Championships were due February 15, 2026. The bid window is closed. Awarded meets are listed on the State Meets page.",
+    "href": "/state-meets/",
+    "action": "View State Meet Schedule",
+    "external": false
   },
   {
     "title": "Update to Xcel Bronze and Silver Competitive Seasons",
     "date": "December 1, 2025",
     "category": "NorCal",
-    "summary": "NorCal State Administrative Committee guidance covering Fall and Spring competitive seasons for Xcel Bronze and Silver."
+    "summary": "NorCal approved a two-year pilot with two Xcel Bronze and Silver competitive seasons, each ending in a NorCal State Championship, beginning Fall 2026.",
+    "href": "/state-meets/#bronze-silver-pilot",
+    "action": "Read Pilot Details",
+    "external": false
   },
   {
     "title": "State Administrative Committee Meeting Minutes (Nov 4, 2025)",
     "date": "December 1, 2025",
-    "category": "Governance",
-    "summary": "Published minutes from the November 4, 2025 NorCal State Administrative Committee meeting.",
-    "pdf_url": "https://cdn3.sportngin.com/attachments/document/fd63-3539326/State_Administrative_Committee_Meeting_-_Nov_4__2025.pdf"
+    "category": "NorCal",
+    "summary": "Published minutes from the November 4, 2025 NorCal State Administrative Committee meeting, including the Bronze and Silver pilot vote and spectator admission rates.",
+    "href": "https://cdn3.sportngin.com/attachments/document/fd63-3539326/State_Administrative_Committee_Meeting_-_Nov_4__2025.pdf",
+    "action": "Download Minutes PDF",
+    "external": true
   }
 ]

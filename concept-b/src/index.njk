@@ -1,23 +1,23 @@
 ---
 layout: base.njk
 title: Home
-description: Northern California USA Gymnastics Women's Program official directory for 2026-2027 State Championships, qualifying scores, petition forms, and committee contacts.
+description: Northern California USA Gymnastics Women's Program official directory for Spring 2027 State Championships, qualifying scores, petition forms, and committee contacts.
 ---
 <section class="editorial-hero">
   <div class="wrap hero-split">
     <div>
       <span class="season-tag">2026-2027 Competitive Season</span>
       <h1>Northern California Women's USA Gymnastics</h1>
-      <p class="lead">State championship schedules, qualifying and petition standards, downloadable forms, and direct contacts for Northern California Development Program and Xcel clubs.</p>
+      <p class="lead">Spring 2027 state championship schedules, qualifying and petition standards, petition forms, and direct contacts for Northern California Development Program and Xcel clubs.</p>
       <div class="hero-btns">
-        <a class="btn-b btn-navy" href="/state-meets/">View 2026-2027 State Meets</a>
-        <a class="btn-b btn-red" href="/forms/">Petition Forms &amp; PDFs</a>
+        <a class="btn-b btn-navy" href="/state-meets/">View Spring 2027 State Meets</a>
+        <a class="btn-b btn-red" href="/forms/">Petition Forms &amp; Instructions</a>
       </div>
     </div>
     <aside class="ledger-panel" aria-label="Season snapshot">
       <div class="stat-trio">
         <div class="stat-box">
-          <span class="stat-num">5</span>
+          <span class="stat-num">3</span>
           <span class="stat-label">State Meets</span>
         </div>
         <div class="stat-box">
@@ -41,6 +41,9 @@ description: Northern California USA Gymnastics Women's Program official directo
           {% endif %}
         {% endfor %}
       </ul>
+      <div class="ledger-foot">
+        <a class="btn-b btn-red btn-sm-b" href="/state-meets/#region-1">2027 Region 1 Championships</a>
+      </div>
     </aside>
   </div>
 </section>
@@ -49,24 +52,26 @@ description: Northern California USA Gymnastics Women's Program official directo
   <div class="wrap">
     <div class="band-head">
       <div>
-        <h2>2026-2027 State Championship Schedule</h2>
-        <p>Chronological state meet ledger for Fall 2026 and Spring 2027.</p>
+        <h2>Spring 2027 State Championship Schedule</h2>
+        <p>Three upcoming NorCal Women's State Championships for Xcel Bronze and Silver, Development Program Levels 6-10, and Xcel Gold through Sapphire.</p>
       </div>
       <a class="btn-b btn-navy btn-sm-b" href="/state-meets/">Full Championship Guide</a>
     </div>
     <div class="schedule-list">
       {% for meet in state_meets %}
-      <div class="schedule-row">
-        <div class="sched-date">{{ meet.dates }}</div>
-        <div class="sched-main">
-          <h3>{{ meet.title }}</h3>
-          <p>{{ meet.venue }}, {{ meet.city }}</p>
+        {% if meet.status == "Upcoming" %}
+        <div class="schedule-row">
+          <div class="sched-date">{{ meet.dates }}</div>
+          <div class="sched-main">
+            <h3>{{ meet.title }}</h3>
+            <p>{{ meet.venue }}, {{ meet.city }}</p>
+          </div>
+          <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
+          <div>
+            <span class="pill pill-upcoming">Upcoming</span>
+          </div>
         </div>
-        <div class="sched-host"><strong>Host:</strong> {{ meet.host }}</div>
-        <div>
-          <span class="pill {% if meet.status == 'Upcoming' %}pill-upcoming{% else %}pill-done{% endif %}">{{ meet.status }}</span>
-        </div>
-      </div>
+        {% endif %}
       {% endfor %}
     </div>
   </div>
@@ -77,32 +82,11 @@ description: Northern California USA Gymnastics Women's Program official directo
     <div class="band-head">
       <div>
         <h2>Qualifying &amp; Petition Standards</h2>
-        <p>{{ scores.note }}</p>
+        <p>Reference scores by division. 2026-27 scores are pending NorCal confirmation.</p>
       </div>
-      <a class="btn-b btn-red btn-sm-b" href="/forms/">Download Petition PDFs</a>
+      <a class="btn-b btn-red btn-sm-b" href="/forms/">Petition Instructions</a>
     </div>
-    <div class="grid-2">
-      <div class="table-shell">
-        <table>
-          <thead><tr><th>Xcel Division</th><th>Qualifying</th><th>Petition</th></tr></thead>
-          <tbody>
-            {% for row in scores.xcel %}
-            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-      <div class="table-shell">
-        <table>
-          <thead><tr><th>Development Program</th><th>Qualifying</th><th>Petition</th></tr></thead>
-          <tbody>
-            {% for row in scores.dp %}
-            <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-    </div>
+    {% include "scores.njk" %}
   </div>
 </section>
 
@@ -116,23 +100,24 @@ description: Northern California USA Gymnastics Women's Program official directo
       <a class="btn-b btn-navy btn-sm-b" href="/news/">All Announcements</a>
     </div>
     <div class="grid-2">
-      <div>
-        <div class="grid-2" style="grid-template-columns: 1fr;">
-          {% for item in news %}
-            {% if loop.index <= 3 %}
-            <article class="panel">
-              <div><span class="pill pill-navy">{{ item.category }}</span> <span style="font-size:0.82rem;color:#4B5563;font-weight:700;">{{ item.date }}</span></div>
-              <h3>{{ item.title }}</h3>
-              <p>{{ item.summary }}</p>
-            </article>
-            {% endif %}
-          {% endfor %}
-        </div>
+      <div class="stack-col">
+        {% for item in news %}
+          {% if loop.index <= 3 %}
+          <article class="panel">
+            <div class="pill-row"><span class="pill pill-navy">{{ item.category }}</span>{% if item.status %} <span class="pill pill-done">{{ item.status }}</span>{% endif %} <span class="item-date">{{ item.date }}</span></div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.summary }}</p>
+            <div class="panel-actions">
+              <a class="btn-b btn-navy btn-sm-b" href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.action }}</a>
+            </div>
+          </article>
+          {% endif %}
+        {% endfor %}
       </div>
       <div class="panel">
         <h3>Six Northern California Judging Zones</h3>
         <p>NorCal State Championship panels draw representation across all six geographic zones, coordinated by SACC Penny Moyce and State Judging Director Julie Andrews.</p>
-        <div class="grid-2" style="margin-top: 8px; gap: 10px;">
+        <div class="grid-2 zone-chip-grid">
           {% for zone in zones %}
           <div class="zone-chip">{{ zone.name }}</div>
           {% endfor %}

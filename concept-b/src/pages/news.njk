@@ -16,14 +16,12 @@ description: Official Northern California USAG and Region 1 news, committee noti
     <div class="grid-2">
       {% for item in news %}
       <article class="panel">
-        <div><span class="pill pill-navy">{{ item.category }}</span> <span style="font-size:0.82rem;color:#4B5563;font-weight:700;">{{ item.date }}</span></div>
+        <div class="pill-row"><span class="pill pill-navy">{{ item.category }}</span>{% if item.status %} <span class="pill pill-done">{{ item.status }}</span>{% endif %} <span class="item-date">{{ item.date }}</span></div>
         <h3>{{ item.title }}</h3>
         <p>{{ item.summary }}</p>
-        {% if item.pdf_url %}
         <div class="panel-actions">
-          <a class="btn-b btn-red btn-sm-b" href="{{ item.pdf_url }}" target="_blank" rel="noopener">Download PDF</a>
+          <a class="btn-b btn-red btn-sm-b" href="{{ item.href }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.action }}</a>
         </div>
-        {% endif %}
       </article>
       {% endfor %}
     </div>

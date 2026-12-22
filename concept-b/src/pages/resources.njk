@@ -1,0 +1,138 @@
+---
+layout: base.njk
+permalink: /resources/
+title: Resources
+description: USA Gymnastics membership, program, coach education, meet director, Region 1, and rules links for Northern California clubs, coaches, and families.
+---
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Resources</h1>
+    <p>Official USA Gymnastics and Region 1 links for membership, programs, coach education, meet directors, and rules.</p>
+  </div>
+</section>
+
+<section class="band" id="programs">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Membership &amp; Programs</h2>
+        <p>USA Gymnastics Women's Program pages.</p>
+      </div>
+    </div>
+    <div class="link-grid">
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/membership/" target="_blank" rel="noopener">Membership</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/women/development/" target="_blank" rel="noopener">Development Program</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/women/xcel/" target="_blank" rel="noopener">Xcel Program</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/women/elite/" target="_blank" rel="noopener">Elite Program</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/women/hopes/" target="_blank" rel="noopener">Hopes Program</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/women/tops/" target="_blank" rel="noopener">TOPs Program</a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-paper" id="coach-education">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Coach Education</h2>
+        <p>Courses, continuing education, webinars, congresses, and camps.</p>
+      </div>
+    </div>
+    <div class="link-grid">
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/education/" target="_blank" rel="noopener">USA Gymnastics Education</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/education/courses/" target="_blank" rel="noopener">Complete Course Catalog</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagym.org/education/live/" target="_blank" rel="noopener">Live Courses &amp; Continuing Education</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagymrc.com/" target="_blank" rel="noopener">Regional Congresses</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagymcongress.com/" target="_blank" rel="noopener">National Congress</a>
+      <a class="btn-b btn-navy link-tile" href="https://usagymvirtualcongress.com/" target="_blank" rel="noopener">Virtual Congress</a>
+      <a class="btn-b btn-navy link-tile" href="https://www.region-one-gymnastics.com/camps-clinics" target="_blank" rel="noopener">Region 1 Camps &amp; Clinics</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="meet-directors">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Meet Directors &amp; Hosting</h2>
+        <p>Certification and hosting guidance for clubs running sanctioned meets.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <article class="panel">
+        <h3>Meet Director Certification</h3>
+        <p>The Meet Director's Exam is offered online through USA Gymnastics Education. The link on the old NorCal rules page no longer works, so start from the course catalog.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/education/courses/" target="_blank" rel="noopener">Find the Meet Director Course</a></div>
+      </article>
+      <article class="panel">
+        <h3>Hosting Guidance</h3>
+        <p>Chapter 5 of the Women's Rules &amp; Policies covers Meet Director responsibilities, and the sanctions chapter covers sanction requirements for hosting.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://static.usagym.org/PDFs/Women/Rules/rp/rulespolicies.pdf" target="_blank" rel="noopener">Rules &amp; Policies (PDF)</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band band-paper" id="regional-national">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Region 1, Western Championships &amp; Development Nationals</h2>
+      </div>
+    </div>
+    <div class="grid-3">
+      <article class="panel">
+        <h3>Region 1</h3>
+        <p>Region 1 Women's Program site for regional news, camps, and championships.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://www.region-one-gymnastics.com/" target="_blank" rel="noopener">Region 1 Website</a></div>
+      </article>
+      <article class="panel">
+        <h3>2027 Region 1 Championships</h3>
+        <p>Dates, locations, and hosts for the April 2027 Regional Championships.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="/state-meets/#region-1">Region 1 Schedule</a></div>
+      </article>
+      <article class="panel">
+        <h3>Western Championships &amp; Development Nationals</h3>
+        <p>National and regional event dates are published on the USA Gymnastics Women's events calendar.</p>
+        <div class="panel-actions"><a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/women/events/" target="_blank" rel="noopener">Women's Events &amp; Calendars</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="rules">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Rules &amp; Policies</h2>
+        <p>Current national documents for the 2026-2027 season.</p>
+      </div>
+      <a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/women/rules/" target="_blank" rel="noopener">USA Gymnastics Rules Page</a>
+    </div>
+    <div class="grid-2">
+      {% for doc in rules %}
+      <article class="panel">
+        <div class="pill-row">
+          <span class="pill pill-navy">{{ doc.category }}</span>
+        </div>
+        <h3>{{ doc.title }}</h3>
+        <p>{{ doc.description }}</p>
+        <div class="panel-actions">
+          <a class="btn-b btn-navy btn-sm-b" href="{{ doc.url }}" target="_blank" rel="noopener">Open Document (PDF)</a>
+        </div>
+      </article>
+      {% endfor %}
+      <article class="panel">
+        <div class="pill-row">
+          <span class="pill pill-navy">Rules &amp; Policies</span>
+        </div>
+        <h3>Women's Program Committee Meeting Minutes</h3>
+        <p>National Women's Program Committee meeting minutes published by USA Gymnastics.</p>
+        <div class="panel-actions">
+          <a class="btn-b btn-navy btn-sm-b" href="https://usagym.org/women/minutes/" target="_blank" rel="noopener">Committee Minutes</a>
+        </div>
+      </article>
+    </div>
+    <p class="section-note">The old NorCal rules page also linked a 2017-18 directory and 2017-2018 Rules &amp; Policies. Those are out of date and are not listed here.</p>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northern California USA Gymnastics//Championship Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Region 1 Levels 8-10 Regional Championships
+BEGIN:VEVENT
+UID:2027-r1-l8-10@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:2027 Region 1 Levels 8-10 Regional Championships
+LOCATION:Pleasanton\, CA
+DESCRIPTION:Region 1 Championships. Host: Pacific West Gymnastics.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

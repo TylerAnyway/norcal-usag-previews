@@ -1,38 +1,43 @@
-[
-  {
+{
+  "state_form": {
     "title": "State Meet Injury Petition Form",
-    "category": "State Petitions",
-    "description": "Required form for athletes unable to compete at sectional or local State-qualifying meets due to injury or illness.",
+    "label": "Revised March 2023 - 2027 confirmation pending",
+    "description": "Form for athletes unable to compete at a State-qualifying meet, or unable to compete all-around, because of injury or illness. The form asks for results of at least one sanctioned meet and written verification from a licensed medical professional with the date of release to return.",
     "url": "https://cdn2.sportngin.com/attachments/document/e99e-3539953/Injury_Petition_Form.pdf"
   },
-  {
-    "title": "NorCal Level 6-10 Regional Petition Instructions",
-    "category": "Regional Petitions",
-    "description": "Step-by-step instructions and score verification requirements for Development Program Levels 6-10.",
-    "url": "https://cdn4.sportngin.com/attachments/document/664d-3293793/2026_Petition_Instructions_NORCAL_6-10__1_.pdf"
+  "floor_music": {
+    "title": "2026 Floor Exercise Music Approval Form",
+    "label": "Effective May 2026",
+    "description": "Submit this form if floor music may contain questionable vocal or lyrical sounds. Effective May 2026, the coach emails the completed form, along with a copy of the music, to the Women's National Music Approval Committee at WAGmusicapproval@usagym.org.",
+    "url": "https://cdn4.sportngin.com/attachments/document/da70-3612382/NEW_WAG_Floor_Exercise_Music_Approval_Form_2026.pdf",
+    "source_url": "https://www.region-one-gymnastics.com/news_article/show/1364978"
   },
-  {
-    "title": "NorCal Xcel Regional Petition Instructions",
-    "category": "Regional Petitions",
-    "description": "Regional petition documentation checklist for Xcel Gold, Platinum, Diamond, and Sapphire athletes.",
-    "url": "https://cdn3.sportngin.com/attachments/document/8711-3293792/2026_Petition_Instructions_NORCAL_XCEL.pdf"
-  },
-  {
-    "title": "NorCal Level 8, 9 & 10 Event Specialist Regional Petition",
-    "category": "Regional Petitions",
-    "description": "Instructions for Development Program Level 8-10 Individual Event Specialist regional petitions.",
-    "url": "https://cdn3.sportngin.com/attachments/document/e29c-3293795/2026_Petition_Instructions_NORCAL_8__9___10_Regional_-__Event_Specialist__1_.pdf"
-  },
-  {
-    "title": "NorCal Xcel Event Specialist Regional Petition",
-    "category": "Regional Petitions",
-    "description": "Instructions for Xcel Individual Event Specialist regional petitions.",
-    "url": "https://cdn3.sportngin.com/attachments/document/fb53-3293794/2026_Petition_Instructions_NORCAL_XCEL_-_Event_Specialist.pdf"
-  },
-  {
-    "title": "2023-2024 Financial Statement",
-    "category": "State Finances",
+  "financial": {
+    "title": "2023-24 Financial Statement",
+    "label": "2023-24 (2024-25 / 2025-26 availability pending confirmation)",
     "description": "NorCal Women's USA Gymnastics profit and loss statement for July 2023 through June 2024.",
     "url": "https://cdn4.sportngin.com/attachments/document/a858-3293827/104_-_Womens_CA-N.pdf"
-  }
-]
+  },
+  "regional_archive": [
+    {
+      "title": "Development Program Levels 6-10 Regional Petition Instructions",
+      "dates": "References the 2025-2026 Rules and Policies and the 2026 Region 1 Championships. Request and results deadline listed: March 23, 2026. Physician note deadline listed: March 25, 2026.",
+      "url": "https://cdn4.sportngin.com/attachments/document/664d-3293793/2026_Petition_Instructions_NORCAL_6-10__1_.pdf"
+    },
+    {
+      "title": "Xcel Regional Petition Instructions",
+      "dates": "References the 2025-2026 Rules and Policies and the 2026 Xcel Region 1 Championships. Request and results deadline listed: March 30, 2026. Physician note deadline listed: April 1, 2026.",
+      "url": "https://cdn3.sportngin.com/attachments/document/8711-3293792/2026_Petition_Instructions_NORCAL_XCEL.pdf"
+    },
+    {
+      "title": "Levels 8-10 Individual Event Specialist Regional Petition",
+      "dates": "References the 2025-2026 Rules and Policies and the 2026 Region 1 Championships. Request and results deadline listed: March 23, 2026. The physician note deadline is printed as March 25, 2065, which appears to be a typo.",
+      "url": "https://cdn3.sportngin.com/attachments/document/e29c-3293795/2026_Petition_Instructions_NORCAL_8__9___10_Regional_-__Event_Specialist__1_.pdf"
+    },
+    {
+      "title": "Xcel Individual Event Specialist Regional Petition",
+      "dates": "References the 2025-2026 Rules and Policies and the 2026 Xcel Region 1 Championships. Covers Xcel Diamond and Sapphire IES petitions. Request and results deadline listed: March 30, 2026. Physician note deadline listed: April 1, 2026.",
+      "url": "https://cdn3.sportngin.com/attachments/document/fb53-3293794/2026_Petition_Instructions_NORCAL_XCEL_-_Event_Specialist.pdf"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northern California USA Gymnastics//Championship Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NorCal and Region 1 2027 Championships
+BEGIN:VEVENT
+UID:2027-xbs-spring-state@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:2027 Xcel Bronze & Silver Spring State Championships
+LOCATION:Sonoma County Event Center at the Fairgrounds\, Santa Rosa\, CA
+DESCRIPTION:Xcel Bronze & Silver (Spring). Host: Redwood Empire Gymnastics.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-l6-10-state@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:2027 Level 6-10 State Championships
+LOCATION:Henry J. Kaiser Center for the Arts\, Oakland\, CA
+DESCRIPTION:Development Program Levels 6-10. Host: Head Over Heels Athletic
+  Arts.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-xgsa-state@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:2027 Xcel Gold-Sapphire State Championships
+LOCATION:Visalia Convention Center\, Visalia\, CA
+DESCRIPTION:Xcel Gold\, Platinum\, Diamond & Sapphire. Host: Central Califo
+ rnia Gymnastics Institute (CCGI).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-r1-l8-10@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:2027 Region 1 Levels 8-10 Regional Championships
+LOCATION:Pleasanton\, CA
+DESCRIPTION:Region 1 Championships. Host: Pacific West Gymnastics.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-r1-l6-7@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:2027 Region 1 Levels 6-7 Regional Championships
+LOCATION:Glendale\, AZ
+DESCRIPTION:Region 1 Championships. Host: Arizona Dynamics.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-r1-xcel@norcalusag.com
+DTSTAMP:20261222T025513Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:2027 Region 1 Xcel Gold-Sapphire Regional Championships
+LOCATION:Ontario\, CA
+DESCRIPTION:Region 1 Championships. Host: Winner's Gymnastics.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

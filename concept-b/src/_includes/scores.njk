@@ -1,0 +1,33 @@
+<div class="season-label-row">
+  <span class="season-label">{{ scores.label }}</span>
+  <span class="source-note">Source: <a href="{{ scores.source_url }}" target="_blank" rel="noopener">{{ scores.source }}</a> | Verified {{ scores.verified }}</span>
+</div>
+<p class="section-note">{{ scores.note }}</p>
+<div class="grid-2 score-tables">
+  <div class="table-shell">
+    <table>
+      <thead><tr><th>Xcel Division</th><th>State Qualifying</th><th>Petition Score</th></tr></thead>
+      <tbody>
+        {% for row in scores.xcel %}
+        <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="table-shell">
+    <table>
+      <thead><tr><th>Development Program</th><th>State Qualifying</th><th>Petition Score</th></tr></thead>
+      <tbody>
+        {% for row in scores.dp %}
+        <tr><td>{{ row.level }}</td><td class="score-val">{{ row.qualifying }}</td><td class="score-val">{{ row.petition }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+<ul class="pending-list">
+  {% for p in scores.pending %}
+  <li><span>{{ p.item }}</span> <span class="pill pill-pending">{{ p.status }}</span></li>
+  {% endfor %}
+</ul>
+<p class="section-note">Questions about 2026-27 scores: contact the <a href="/committee/">NorCal State Committee</a>.</p>

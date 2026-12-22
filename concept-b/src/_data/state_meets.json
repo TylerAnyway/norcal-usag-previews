@@ -30,7 +30,10 @@
     "levels": "Xcel Bronze & Silver (Spring)",
     "host": "Redwood Empire Gymnastics",
     "venue": "Sonoma County Event Center at the Fairgrounds",
-    "city": "Santa Rosa, CA"
+    "city": "Santa Rosa, CA",
+    "start": "20270313",
+    "end": "20270315",
+    "ics": "2027-xcel-bronze-silver-spring-state.ics"
   },
   {
     "id": "2027-l6-10-state",
@@ -41,7 +44,10 @@
     "levels": "Development Program Levels 6-10",
     "host": "Head Over Heels Athletic Arts",
     "venue": "Henry J. Kaiser Center for the Arts",
-    "city": "Oakland, CA"
+    "city": "Oakland, CA",
+    "start": "20270319",
+    "end": "20270321",
+    "ics": "2027-level-6-10-state.ics"
   },
   {
     "id": "2027-xgsa-state",
@@ -52,6 +58,9 @@
     "levels": "Xcel Gold, Platinum, Diamond & Sapphire",
     "host": "Central California Gymnastics Institute (CCGI)",
     "venue": "Visalia Convention Center",
-    "city": "Visalia, CA"
+    "city": "Visalia, CA",
+    "start": "20270403",
+    "end": "20270405",
+    "ics": "2027-xcel-gold-sapphire-state.ics"
   }
 ]
